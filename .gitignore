@@ -1,0 +1,29 @@
+# Showcase Mode: Ignore everything by default
+/*
+!README.md
+!LICENSE
+!.gitignore
+
+# Allow assets folder structure but ignore its contents
+!assets/
+assets/*
+
+# Explicitly allow ONLY these specific branding assets
+!assets/icon.png
+!assets/splash-icon.png
+!assets/adaptive-icon.png
+
+# Allow screenshots folder (for future use)
+!screenshots/
+
+# Standard ignores for safety
+node_modules/
+.expo/
+dist/
+web-build/
+android/
+ios/
+*.jks
+*.zip
+*.py
+.vscode/
