@@ -31,7 +31,11 @@ A comprehensive, interactive Periodic Table application built with **React Nativ
 - **Google Mobile Ads** & **IAP**
 
 ### 📸 Screenshots
-*(Coming Soon)*
+<p align="center">
+  <img src="screenshots/screenshot1.png" width="30%" />
+  <img src="screenshots/screenshot2.png" width="30%" /> 
+  <img src="screenshots/screenshot3.png" width="30%" />
+</p>
 
 ---
 
@@ -56,7 +60,12 @@ A comprehensive, interactive Periodic Table application built with **React Nativ
 - **Google Mobile Ads** & **IAP**
 
 ### 📸 Ekran Görüntüleri
-*(Yakında)*
+<p align="center">
+  <img src="screenshots/screenshot1.png" width="30%" />
+  <img src="screenshots/screenshot2.png" width="30%" /> 
+  <img src="screenshots/screenshot3.png" width="30%" />
+</p>
+
 
 ---
 
