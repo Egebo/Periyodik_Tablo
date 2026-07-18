@@ -37,9 +37,10 @@ A high-performance, interactive Periodic Table application engineered with **Rea
 
 ### 📸 Screenshots
 <p align="center">
-  <img src="screenshots/screenshot1.png" width="30%" />
-  <img src="screenshots/screenshot2.png" width="30%" /> 
-  <img src="screenshots/screenshot3.png" width="30%" />
+  <img src="screenshots/screenshot1.png" width="23%" />
+  <img src="screenshots/screenshot2.png" width="23%" /> 
+  <img src="screenshots/screenshot3.png" width="23%" />
+  <img src="screenshots/screenshot4.png" width="23%" />
 </p>
 
 ---
@@ -71,9 +72,10 @@ A high-performance, interactive Periodic Table application engineered with **Rea
 
 ### 📸 Ekran Görüntüleri
 <p align="center">
-  <img src="screenshots/screenshot1.png" width="30%" />
-  <img src="screenshots/screenshot2.png" width="30%" /> 
-  <img src="screenshots/screenshot3.png" width="30%" />
+  <img src="screenshots/screenshot1.png" width="23%" />
+  <img src="screenshots/screenshot2.png" width="23%" /> 
+  <img src="screenshots/screenshot3.png" width="23%" />
+  <img src="screenshots/screenshot4.png" width="23%" />
 </p>
 
 ---
